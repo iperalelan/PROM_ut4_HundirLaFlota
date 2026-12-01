@@ -5,7 +5,7 @@ package es.masanz.ut4;
 public class Main {
     public static void main(String[] args) {
 
-        
+
 
         }
     }
